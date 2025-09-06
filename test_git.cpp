@@ -23,3 +23,7 @@ int main(){
 // git branch -M b1 (create new branch name b1)
 // git switch -c b2 (create b2 if it does not exist and switch)
 // git switch b1 (to switch to b1)
+// git stash (deletes the file by adding it to bin)
+// git stash pop (retrieves the file back)
+// git merge (to add change from one to another)
+// git merge b1
