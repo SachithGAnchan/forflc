@@ -15,3 +15,11 @@ int main(){
 // git log (shows changes)
 // git log --oneline (above in brief)
 // git branch
+// .gitignore 
+// create file(write file name inside it to ignore) and do> 
+// git add .gitignore
+// (therefor git will not track the file)
+// git branch (to show all branch)
+// git branch -M b1 (create new branch name b1)
+// git switch -c b2 (create b2 if it does not exist and switch)
+// git switch b1 (to switch to b1)
